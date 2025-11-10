@@ -1,0 +1,25 @@
+# Ignore system & temp folders
+AppData/
+Application Data/
+Cookies/
+Local Settings/
+My Documents/
+Documents/My Music/
+Documents/My Pictures/
+Documents/My Videos/
+Recent/
+SendTo/
+Start Menu/
+Templates/
+
+# Ignore Android emulator and system files
+.android/
+*.avd/
+
+# Ignore build and temporary files
+bin/
+build/
+out/
+*.log
+*.tmp
+*.class
